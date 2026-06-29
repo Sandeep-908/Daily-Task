@@ -1,0 +1,56 @@
+
+/* h1{
+    color: blue;
+}
+p{
+    color: aqua;
+    font-size: 20px;
+}
+
+h4{
+    color: rgb(219, 97, 9);
+
+} */
+ /* Universal Selector  */
+
+ *{
+    color: rgb(223, 21, 21);
+} 
+/* Class Selector  */
+.crt{
+    color: rgb(168, 94, 238);
+}
+
+#main{
+    color: peru;
+    background-color: black;
+    text-align: center;
+}
+
+/* Group Selector */
+
+h3,button{
+    color: red;
+}
+
+/* Descendant selector  */
+
+div p{
+    color: green;
+
+} 
+
+section h2{
+    color: rgb(231, 143, 12);
+}
+
+/* Child Selector  */
+
+div > p{
+    color: green;
+}
+
+ul > li {
+    color: red;
+}
+
