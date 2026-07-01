@@ -1,0 +1,40 @@
+/* YouTube Layout  */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: red;
+    color: white;
+}
+
+input{
+    padding: 8px;
+    width: 200px;
+
+}
+/* Video section  */
+.container{
+    display: flex;
+flex-wrap: wrap;
+gap: 20px;
+padding: 20px;
+
+}
+.card{
+    width: 250px;
+}
+.thumbnail{
+    height: 150px;
+    background: gray;
+    border-radius: 8px;
+}
+h4{
+    margin: 10px 0 5px;
+}
+p{
+    color: gray;
+}
+
+

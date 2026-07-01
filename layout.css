@@ -1,0 +1,128 @@
+/* Layout */
+
+header{
+    background: orange;
+    padding: 20px;
+}
+
+nav{
+    background: lightblue;
+    padding: 15px;
+}
+section{
+    background: lightgreen;
+    padding: 40px;
+}
+
+footer{
+    background: gray;
+    padding: 20px;
+}
+
+/* Grid  */
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* 1fr 1fr  means creates  two equal columns  */
+    gap: 20px;
+}
+.container div{
+    background: orange;
+    padding: 30px;
+}
+
+/* grid cards  */
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+}
+
+.cards div{
+    background: lightblue;
+    padding: 40px;
+}
+
+/* grid template columns */
+.cont{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    gap: 20px;
+}
+.item{
+    background: lightcoral;
+    padding: 20px;
+    
+}
+
+/* Grid template row  */
+.row{
+    display: grid;
+    grid-template-columns: 100px 100px;
+    grid-template-rows: 80px 80px;
+
+}
+.it{
+    background: lightpink;
+}
+
+.col{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+
+}
+.one{
+    grid-column: 1 / 3;
+}
+.ct{
+    background: orange;
+    padding: 20px;
+}
+
+
+/* grid row*/
+
+.grow{
+    display: grid;
+    grid-template-columns: 100px 100px ;
+    grid-template-rows: 100px 100px ;
+
+}
+.two{
+    grid-row: 1/3;
+}
+.bt{
+    background: wheat;
+}
+
+/* Jusify items  */
+
+.vt{
+    display: grid;
+    height: 100px;
+    justify-items: center;
+    border: 2px solid black;
+}
+.box{
+width: 40px;
+height: 40px;
+background: cyan;
+}
+
+
+/* Allign Items  */
+
+.gt{
+    display: grid;
+    height: 100px;
+    align-items: center;
+    border: 2px solid black;
+}
+.box1{
+width: 40px;
+height: 40px;
+background: cyan;
+}
+
