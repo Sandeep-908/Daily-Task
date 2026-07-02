@@ -1,0 +1,132 @@
+/* media Queries  */
+
+.container{
+    width: 200px;
+    height: 100px;
+    background:orange;
+}
+@media(max-width:768px){
+    .container{
+        background: green;
+        width: 250px;
+    }
+}
+
+h1{
+    font-size: 40px;
+}
+@media(max-width:600px){
+    h1{
+        font-size: 25px;
+    }
+}
+
+/* Responsive Web Design  */
+
+/* Responsive Container  */
+.res{
+    display: flex;
+    gap: 20px;
+}
+.box{
+    background: skyblue;
+    padding: 20px;
+}
+@media(max-width:768px){
+    .res{
+        flex-direction: column;
+    }
+}
+
+/* Responsive Image  */
+
+img{
+    width: 100px;
+    max-width:300px;
+    height: auto;
+}
+/* image adjusts acoording to screen size */
+
+/* Responsive width  */
+ 
+.card{
+    width: 250px;
+    background: rgb(13, 103, 133);
+    padding: 20px;
+}
+@media(max-width:768px){
+    .card{
+        width: 200px;
+    }
+}
+
+@media(max-width:480px){
+    .card{
+        width: 100%;
+    }
+}
+
+h2{
+    font-size: 40px;
+}
+p{
+    font-size: 40px;
+}
+
+@media(max-width:768px){
+    h1{
+        font-size: 30px;
+    }
+    p{
+        font-size: 16px;
+    }
+}
+
+/* Responsive Navigation  */
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+@media(max-width:768px){
+    nav{
+        flex-direction: column;
+    }
+}
+
+nav{
+    justify-content: center;
+}
+
+@media(max-width:480){
+    nav{
+        align-items: center;
+    }
+}
+
+.conta{
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+gap: 20px;
+}
+.box1{
+    background: skyblue;
+    padding: 20px;
+}
+@media(max-width:768px){
+    .conta{
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.conta{
+    display: flex;
+    gap: 20px;
+}
+@media(max-width:600px){
+    .conta{
+        flex-direction: column;
+    }
+}
+
