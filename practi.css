@@ -1,0 +1,142 @@
+/* Multiple concepts within single page  */
+body{
+ 
+margin:0;
+ 
+background:#f4f4f4;
+ 
+}
+ 
+header{
+ 
+background:blue;
+ 
+color:white;
+ 
+padding:20px;
+ 
+text-align:center;
+ 
+}
+ 
+.container{
+ 
+display:flex;
+ 
+justify-content:center;
+ 
+gap:20px;
+ 
+margin-top:30px;
+ 
+}
+ 
+.card{
+ 
+width:250px;
+ 
+padding:20px;
+ 
+border:2px solid black;
+ 
+background:white;
+ 
+opacity:0.9;
+ 
+}
+ /* Flexbox Responsive  */
+ .cont{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+ }
+ .boxx{
+    background: skyblue;
+    padding: 30px;
+    flex:1;
+ }
+ @media(max-width:768px){
+    .cont{
+    flex-direction: column;
+ }
+}
+
+/* Grid Responsive  */
+.grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding: 20px;
+}
+.items{
+    background: orange;
+    padding: 30px;
+    text-align: center;
+}
+@media(max-width:768px){
+    .grid{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width:768px){
+    .grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive Navigation Menu  */ 
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: black;
+    padding: 20px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+/* tablet */
+
+@media(max-width:768px){
+    nav{
+        gap: 10px;
+    }
+}
+
+/* Mobile */
+@media(max-width:480px){
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+/* Specificity  */
+
+h1{
+    color:violet;
+}
+.heading{
+    color: green;
+}
+#spec{
+    color: red;
+}
+ /* id selector has higher Specificity  */
+
+/* Important  */
+#imp{
+    color:violet !important;
+}
+p{
+    color: blue;
+}
+ /* !important overrides other css declarations  */
+
+
+ 

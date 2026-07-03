@@ -1,0 +1,30 @@
+#title{
+    color: blue;
+    text-align: center;
+}
+.box{
+    background: lightblue;
+    padding: 20px;
+    margin: 20px;
+    border: 3px solid black;
+    width: 200px;
+}
+
+/* Individual examples for every css topic  */
+
+ /* border */
+
+ .bor{
+    border: 4px dashed red;
+    padding: 20px;
+ }
+
+ /* position  */
+
+ .item{
+    position: relative;
+    left: 40px;
+    top: 20px;
+    background: orange;
+    padding: 20px;
+ }
